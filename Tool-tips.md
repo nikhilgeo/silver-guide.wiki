@@ -14,5 +14,6 @@
 * When there is function overloading
 	1. Overload by class_wraper.fun.overload('arg_type1','arg_type2',..).implementation = fun (a,b,..)
 	2. To overload the constructor make use of $init instead of function name i.e the class name of the constructor.
+        3. String - java.lang.String, Byte - [B, Int - Int
 2. Call a class method
 	1. Find a loaded instance of the class by Java.choose() and class the needed function
