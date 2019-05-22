@@ -1,3 +1,6 @@
+## adb commands
+* adb shell pm list packages -f
+
 ## apktool - extract,decode the apk
 * apktool d app.apk - decode-extract
 * apktool b foldername -o new.pak - build apk from decoded folder (sign the apk afterwards)
